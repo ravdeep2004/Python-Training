@@ -5,7 +5,6 @@ data = {
     "body": "Learning APIs",
     "userId": 1
 }
-
 response = requests.post(url, json=data)
 
 print(response.status_code)
